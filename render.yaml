@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: aqeelking-md
+    runtime: docker
+    dockerfilePath: lib/Dockerfile
+    envVars:
+      - key: OWNER_NUMBER
+        value: ""
+      - key: BOT_NAME
+        value: "AQEELKING"
+      - key: BOT_OWNER
+        value: "AQEELKING"
+      - key: WHATSAPP_CHANNEL_URL
+        value: "https://whatsapp.com/channel/0029Vb6n6NPGOj9mT6c7MS27"
+      - key: COMMAND_MODE
+        value: "public"
+      - key: TIMEZONE
+        value: "Asia/Karachi"
+    startCommand: npm run start:optimized
